@@ -1,0 +1,204 @@
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page design */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #243247;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 5%;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0a66c2;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #243247;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #0a66c2;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px #cccccc;
+}
+
+/* Banner image */
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Profile section - Flexbox */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #0a66c2;
+}
+
+.profile-info h1 {
+    color: #0a66c2;
+    font-size: 34px;
+}
+
+.profile-info p {
+    font-size: 18px;
+    color: #475569;
+}
+
+/* Sections */
+section {
+    padding: 25px 30px;
+    border-top: 1px solid #dddddd;
+}
+
+h2 {
+    color: #0a66c2;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* Cards */
+.card {
+    background-color: #f3f6f9;
+    border: 1px solid #dbe3ed;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.card h3 {
+    color: #0a66c2;
+    margin-bottom: 8px;
+}
+
+/* Skills - Flexbox */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background-color: #e3f0ff;
+    color: #0756a4;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Projects - CSS Grid */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* Contact buttons */
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #0a66c2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #004182;
+}
+
+/* Footer */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .profile-info h1 {
+        font-size: 26px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
